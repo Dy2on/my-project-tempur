@@ -1,0 +1,37 @@
+@charset "utf-8";
+
+html { font-size: 62.5%;} /* 100% = 16px | 62.5% = 10px */
+
+* {margin: 0; padding: 0; box-sizing: border-box;}
+table {border-collapse: collapse; width: 100%;}
+ul, ol {list-style: none;}
+a {color: #000; text-decoration: none;}
+address {font-style: normal;}
+
+
+fieldset, input, textarea, select {vertical-align:middle; outline: none; appearance: none; border: 0;}
+/* select 태그 화살표 없애기 appearance: none;  세로정렬 vertical-align: auto; (다른 태그에서 추가할 수 없는, 특수한 요소)*/
+
+
+legend {display: none;}
+
+
+/* 스와이퍼 공통 버튼 */
+.swiper-button-next:after,.swiper-button-prev:after {display: none;}
+.swiper-button-prev, .swiper-button-next {transform: translateY(-50%); width: 70px; height: 150px; margin: 0; background: none;}
+
+.swiper-button-prev.shape1 {position: absolute; top: 50%; left: 50px; right: auto; width: 70px; height: 150px; outline: none;}
+.swiper-button-prev.shape1 svg {position: absolute; top: 0; left: 0; right: auto; width: 50px; height: 150px;}
+.swiper-button-prev.shape1 path {stroke: #B4D7FD; stroke-width: 4; fill: transparent; transition: 1s; stroke-linecap: round;}
+  
+.swiper-button-prev.shape1 p {position: absolute; top: 50%; left: auto; right: -10px; width: auto; transform: translateY(-50%) rotate(-90deg); font-family: "Metropolis"; font-size: 15px; font-weight: 300; color:#333; line-height: 1; letter-spacing: 1px;}
+.swiper-button-prev.shape1 p span {opacity: 0; color: #71AEEF;}
+.swiper-button-prev.shape1:hover p span {opacity: 1;}
+  
+.swiper-button-next.shape2 {position: absolute; top: 50%; left: auto; right: 50px; width: 70px; height: 150px; outline: none;}
+.swiper-button-next.shape2 svg {position: absolute; top: 0; left: auto; right: 0; width: 50px; height: 150px;}
+.swiper-button-next.shape2 path {stroke: #B4D7FD; stroke-width: 4; fill: transparent; transition: 0.6s; stroke-linecap: round;}
+  
+.swiper-button-next.shape2 p {position: absolute; top: 50%; left: -10px; right: auto; width: auto; transform: translateY(-50%) rotate(90deg); font-family: "Metropolis"; font-size: 15px; font-weight: 300; color:#333; line-height: 1; letter-spacing: 1px;}
+.swiper-button-next.shape2 p span {opacity: 0; color: #71AEEF;}
+.swiper-button-next.shape2:hover p span {opacity: 1;}

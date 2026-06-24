@@ -1,0 +1,364 @@
+body {font-family: 'Comfortaa', cursive; font-size: 1.6rem; line-height: 1.5; color: #000;}
+.clearfix:after {content: ''; display: block; clear: both;}
+.inner { max-width: calc(100% - 600px); margin: 0 auto; } /* 지정된 크기 */
+.inner_100 { max-width: 100%; margin: 0 auto; } /* 100% */
+.hangle {font-family: 'Gothic A1', sans-serif;}
+
+@media (max-width: 768px) {
+    .inner { max-width: calc(100% - 3rem); margin: 0 auto; }
+} 
+
+/* all_wrap */
+.all_wrap { width:100%; height:100%; background:#71AEEF; position:fixed; left:0; top:0; z-index:9999999; }
+.all_wrap h2 { font-family: 'Philosopher', sans-serif; font-size: 10rem; font-weight: 700; text-transform: uppercase; text-align: center; color: #444; padding: 150px 0 40px; }
+.all_wrap .all_gnb { width: 1200px; margin: 0 auto; }
+.all_wrap .all_gnb > li { width: 20%; float: left; text-align: center;}
+.all_wrap .all_gnb > li > a { display: block; padding: 50px 0; font-size: 3rem; color:#fff;}
+.all_wrap .all_depth2 { border-top: 3px solid rgba(0, 0, 0, 0.1); padding-top: 50px; margin: 0 30px; }
+.all_wrap .all_depth2 li a { display: block; padding: 10px 0; color: rgba(255, 255, 255, 0.5); transition: color 0.5s; font-size: 2rem;}
+.all_wrap .all_depth2 li a:hover { color: rgba(0, 0, 0, 0.5);}
+
+.all_wrap .all_close { color: #EFF7FF; position:absolute; right: 3%; top:5%; font-size: 8rem; cursor: pointer;}
+
+
+/* header */
+#header {position: relative; font-weight: 900; border-bottom: 1px solid #DDDDDD;}
+#header .inner {display: flex; justify-content: space-between; height: 100px; align-items: center;}
+#header h1 img {display: block; width: 120px;}
+
+#header .gnb > li {float: left; padding: 0 20px; position: relative;}
+#header .gnb > li > a {display: block; color: #444444;}
+#header .gnb > li:hover > a {color: #71AEEF;}
+
+#header .gnb > li .depth2 {position: absolute; left: 0; top: 63px; background: #fff; z-index: 9; width: 400px; height: 200px; padding-top: 20px;}
+#header .gnb > li .depth2 > ul {width: calc(32.5% - 5%); display: flex; flex-wrap: wrap; float: left;}
+#header .gnb > li .depth2 > img {width: calc(100% - (32.5% + 5%)); height: 160px; margin-left: 20px;}
+#header .gnb > li .depth2 li a {display: block; padding: 8px 10px 8px 20px; color: #888; font-size: 1.4rem;}
+#header .gnb > li .depth2 li:hover a {color: #B4D7FD;}
+#header .gnb > li .depth2 .hangle {font-family: 'Gothic A1', sans-serif; font-weight: 600;}
+
+
+#header .mgnb_wrap { z-index: 999999; position: fixed; left: 100%; top: 0; width: 100%; height: 100%; padding: 70px 2rem 0; background: #fff; }
+#header .mgnb { border-top: 1px solid #111;}
+#header .mgnb > li { padding: 15px 0 10px; border-bottom: 1px solid #ddd; font-size: 1.4rem; }
+#header .mdepth2 { padding: 10px 0 0 30px; }
+#header .mdepth2 > li { position: relative; }
+#header .mdepth2 > li:before { content: ''; width: 4px; height: 4px; background: #ccc; border-radius: 50%; position: absolute; left: -12px; top: 8px; }
+#header .mdepth2 > li a { color:#aaa; font-size: 1rem; display: block; padding: 3px 0; }
+
+#header .mgnb_close { font-size: 3rem; position: absolute; right: 1rem; top: 10px; cursor: pointer;}
+
+
+#header .util > li {float: left; font-size: 2rem;}
+#header .util > .sitemap {font-size: 3.5rem; padding: 5px 0 0 40px;}
+#header .util > .sitemap i {color: #444444;}
+#header .util > .search {font-size: 2rem; border: 1px solid #444444; padding: 6px 200px 4px 10px; border-radius: 25px; margin-top: 6px;}
+#header .util > .search i {color: #444444;}
+#header .util > .ham { display: none; }
+
+
+/* search */
+.search_wrap { position: absolute; left: 0; width: 100%; background: #fff; z-index: 99999; border-top: 1px solid #ddd; }
+.search_wrap fieldset { height: 200px; display: flex; justify-content: center; align-items: center; }
+.search_wrap input[type="text"] { font-family: 'LeferiBase', san-serif; background: #fff; border-bottom: 2px solid #555; min-width: 250px; width:30%; height: 50px; font-size: 2rem; padding-bottom: 1rem;}
+.search_wrap input[type="submit"] { background: url('../images/common/search.png') no-repeat center center; border-bottom: 2px solid #555; font-size: 0; width: 50px; height: 50px; cursor: pointer; }
+.search_wrap .search_close { display: inline-block; width: 40px; height: 40px; border-radius: 50%; position: absolute; left: calc(50% - 20px); bottom: -20px; padding-top: 10px; background: #555; color: #fff; text-align: center; cursor: pointer; }
+
+
+@media (max-width: 768px) {
+    #header .inner {height: 75px;}
+    #header h1 {padding-left: 2rem;}
+    #header h1 img {width: 80px;}
+    #header .gnb {display: none;}
+    #header .util > .sitemap {display: none;}
+    #header .util > .ham {display: block; padding: 8px 0 0 0; font-size: 3rem;}
+    #header .util > .search {border: none; padding: 8px 20px 0 0px;}
+
+    .search_wrap fieldset { height: 150px;}
+    .search_wrap input[type="text"] {border-bottom: 1px solid #555; font-size: 1.4rem; padding-bottom: 0rem;}
+    .search_wrap input[type="submit"] {border-bottom: 1px solid #555;}
+    .search_wrap .search_close {width: 30px; height: 30px; bottom: -15px; padding-top: 4px;}
+} 
+
+
+
+/* container */
+#container section:not(:first-of-type) {padding: 150px 0 150px;}
+
+.btn_more a {display : block; color: #ffffff; font-size: 8rem;}
+.btn_more a .plus:before {background: #B4D7FD;}
+.btn_search a {display : block; color: #71AEEF; font-size: 5rem;}
+.btn_search a .search:before {background: #EFF7FF; padding: 15px;}
+
+@media (max-width: 768px) {
+    #container section:not(:first-of-type) {padding: 45px 0 45px;}
+    .btn_more a {display : block; color: #ffffff; font-size: 5rem;}
+    .btn_more a .plus:before {background: #B4D7FD;}
+    .btn_search a {display : block; color: #71AEEF; font-size: 5rem;}
+    .btn_search a .search:before {background: #EFF7FF; padding: 15px;}
+} 
+
+/* main_banner */
+#main_banner .mb {position: relative;}
+
+#main_banner .mb_txt h3 {font-size: 2.5rem; font-weight: 300; padding-bottom: 10px;}
+#main_banner .mb_txt h2 {font-size: 4.5rem; padding-bottom: 30px; line-height: 5rem;}
+#main_banner .mb_txt p {font-size: 2rem;}
+
+
+#main_banner .mb1 .mb_txt {position: absolute; left: 12.5%; top: 50%; transform: translateY(-50%); text-align: center;}
+#main_banner .mb1 .mb_img1 {float: right; position: relative;}
+#main_banner .mb1 .mb_img1 img {display: block; width: 100%;}
+
+#main_banner .mb1 .btn_more a {display : block; color: #ffffff; font-size: 8rem;}
+#main_banner .mb1 .btn_more a .plus:before {background: #B4D7FD; position: absolute; left: -6.5%; bottom: 0;}
+
+#main_banner .mb2 .mb_txt {position: absolute; right: 12.5%; top: 50%; transform: translateY(-50%);}
+#main_banner .mb2 .mb_img2 {float: left; position: relative;}
+#main_banner .mb2 .mb_img2 img {display: block; width: 100%;}
+
+#main_banner .mb2 .btn_more a {display : block; color: #ffffff; font-size: 8rem;}
+#main_banner .mb2 .btn_more a .plus:before {background: #B4D7FD; position: absolute; right: -6.2%; bottom: 0;}
+
+#main_banner .page {padding-bottom: 15px; font-size: 2rem;}
+
+@media (max-width: 768px) {
+    #main_banner .mb1 {position: relative;}
+    #main_banner .mb1 .mb_img1 .btn_more {position: absolute; right: 12%; bottom: 36.3%;}
+    #main_banner .mb1 .mb_img1 .btn_more a {font-size: 5rem;}
+
+    #main_banner .mb2 {position: relative;}
+    #main_banner .mb2 .mb_img2 .btn_more {position: absolute; right: 0%; bottom: 36.3%;}
+    #main_banner .mb2 .mb_img2 .btn_more a {font-size: 5rem;}
+
+    #main_banner .swiper-btn {display: none;}
+    #main_banner .mb ul li {height: 55rem;}
+    #main_banner .mb_txt h3 {font-size: 1rem; font-weight: 300; padding: 2rem 0 1rem;}
+    #main_banner .mb_txt h2 {font-size: 2rem; padding-bottom: 1.5rem; line-height: 2rem;}
+    #main_banner .mb_txt p {font-size: 1.2rem;}
+
+    #main_banner .mb1 {display: flex; flex-direction: column;}
+    #main_banner .mb1 .mb_txt {position: static; text-align: left; padding-left: 3rem; padding-top: 10rem;}
+    #main_banner .mb1 .mb_img1 {float: left; position: static; margin-bottom: 2rem;}
+    #main_banner .mb1 .mb_img1 img {height: 350px; width: 100%;}
+    
+    #main_banner .mb2 {display: flex; flex-direction: column;}
+    #main_banner .mb2 .mb_txt {position: static; text-align: left; padding-left: 3rem; padding-top: 12rem;}
+    #main_banner .mb2 .mb_img2 {float: left; position: static; margin-bottom: 2rem; height: 100%;}
+    #main_banner .mb2 .mb_img2 img {height: 350px; width: 100%;}
+
+    #main_banner .page {display: none;}
+} 
+
+
+/* about */
+#about .inner {position: relative; height: 900px;}
+#about h2 {font-size: 4rem; position: absolute; left: 8.712%; top: 0;}
+
+#about .about_list {display: flex; justify-content: right;}
+#about .about_list li {padding-right: 50px;}
+#about .about_list li:first-of-type {padding-top: 400px;}
+#about .about_list li:nth-of-type(2) {padding-top: 250px;}
+#about .about_list .btn_more a {width: 80px; height: 90px; float: right;}
+
+#about .about_list li h3 {font-size: 2rem; padding: 30px 0 20px;}
+#about .about_list li p {font-size: 1.5rem;}
+
+@media (max-width: 768px) {
+    #about .inner {height: 1500px; display: flex; flex-direction: column; align-items: center;}
+    #about h2 {font-size: 1.8rem; position: static;}
+
+    #about .about_list {display: flex; flex-direction: column; align-items: center;}
+    #about .about_list li {padding-right: 0; position: relative;}
+    #about .about_list li:first-of-type {padding-top: 5rem;}
+    #about .about_list li:nth-of-type(2) {padding-top: 5rem;}
+    #about .about_list li:nth-of-type(3) {padding-top: 5rem;}
+    #about .about_list li img {width: 30rem;}
+    #about .about_list .btn_more a {width: 50px; height: 50px; position: absolute; right: 0; top: 4.1rem;}
+
+    #about .about_list li h3 {font-size: 1.8rem; padding: 15px 0 10px;}
+    #about .about_list li p {font-size: 1.2rem;}
+}
+
+/* mattress */
+#mattress .inner {height: 500px; position: relative;}
+#mattress .sub_title {padding-bottom: 20px;}
+#mattress .sub_title h2 {font-size: 5rem;}
+#mattress .sub_title p {font-size: 2rem;}
+
+@media (max-width: 768px) {
+    #mattress .inner {height: 60rem;}
+    #mattress .sub_title {padding-bottom: 10px; margin-left: 1.5rem;}
+    #mattress .sub_title h2 {font-size: 2rem;}
+    #mattress .sub_title p {font-size: 1rem;}
+}
+
+#mattress .mattress_list .box {width: 650px; height: 325px; background: #eee; position: absolute; left: 100px; top: 90px;}
+
+#mattress .mattress_list {display: flex; flex-wrap: wrap; justify-content: space-between; position: relative;}
+#mattress .mattress_list .mattress_img {position: absolute; left: 0; top: 0;}
+#mattress .mattress_list .mattress_txt {position: absolute; right: 0; top: 0; border: #ddd 1px solid; padding: 40px 0 40px 40px; width: 40%;}
+#mattress .mattress_list .mattress_txt h3 {font-size: 3rem; padding-bottom: 30px; color: #444444;}
+#mattress .mattress_list .mattress_txt h3 span {font-size: 1.5rem; color: #1E1E1E; font-weight: 400; padding-left: 10px;}
+#mattress .mattress_list .mattress_txt p {line-height: 30px;}
+
+#mattress .mattress_list .box {position: relative;}
+#mattress .mattress_list .box .btn_more a .plus:before {position: absolute; right: 0%; bottom: 0%;}
+
+@media (max-width: 768px) {
+    #mattress .mattress_list {margin-left: 1.5rem;}
+    #mattress .mattress_list .box {width: 30rem; height: 17rem; position: absolute; left: 3rem; top: 4rem;}
+
+    #mattress .mattress_list {display: flex; flex-direction: column; position: relative;}
+    #mattress .mattress_list li:not(:nth-of-type(1)) {width: 30rem;}
+    #mattress .mattress_list .mattress_img img {width: 30rem;}
+    #mattress .mattress_list .mattress_txt {position: absolute; right: 1.5rem; top: 22rem; border: #ddd 1px solid; padding: 22px; width: 30rem;}
+    #mattress .mattress_list .mattress_txt h3 {font-size: 1.5rem;}
+    #mattress .mattress_list .mattress_txt h3 span {font-size: 0.8rem;padding-left: 10px;}
+    #mattress .mattress_list .mattress_txt p {line-height: 1.8rem; font-size: 1rem;}
+}
+
+
+#mattress .mattress_tap {/*position: absolute; left: 60%; top: 86%;*/ float: right; padding-right: 40px;}
+#mattress .mattress_tap img {display: block; float: left; padding-right: 10px; opacity: 0.5; }
+#mattress .mattress_tap img:hover {opacity: 1;}
+
+@media (max-width: 768px) {
+    #mattress .mattress_tap {position: absolute; left: 1.5rem; top: 46rem; float: left;}
+    #mattress .mattress_tap img {width: 10rem; padding-right: 0.5rem;}
+}
+
+
+
+
+/* pillows */
+#pillows {background: url('../images/main/pillows.jpg') no-repeat; position: relative;}
+#pillows .inner {display: flex; justify-content: space-between;}
+
+#pillows .sub_title {width: 44.271%; position: absolute; top: 300px;}
+#pillows .sub_title h2 {font-size: 5rem; padding-bottom: 4rem;}
+#pillows .sub_title h2 span {display: block; font-size: 2rem;}
+#pillows .btn_more a .plus:before {position: absolute; bottom: 0; left: 40.54%;}
+
+#pillows .pillows_list li {margin-bottom: 50px; display: flex; justify-content: space-between; justify-items: center;}
+#pillows .pillows_list .pillows_txt h3 {font-size: 2.5rem; padding-bottom: 3rem;}
+#pillows .pillows_list .pillows_txt p {font-size: 1.8rem;}
+
+@media (max-width: 768px) {
+    #pillows {background: url('../images/main/pillows_mobile.png') no-repeat; position: relative;}
+    #pillows .inner {display: flex; flex-direction: column;}
+
+    #pillows .sub_title {width: 100%; position: static; margin: 0 1.5rem;}
+    #pillows .sub_title h2 {font-size: 2rem; padding-bottom: 1.4rem;}
+    #pillows .sub_title h2 span {display: inline-block; font-size: 1rem; padding-left: 1rem;}
+    #pillows .sub_title p {font-size: 0.8rem;}
+    #pillows .btn_more a .plus {position: absolute; right: 5rem; top: 7.8%;}
+
+    #pillows .pillows_list {padding-top: 25rem;}
+    #pillows .pillows_list li {margin-bottom: 1.8rem; display: flex; justify-content: space-evenly; justify-items: center;}
+    #pillows .pillows_list li img {width: 10rem;}
+    #pillows .pillows_list .pillows_txt h3 {font-size: 1.2rem; padding-bottom: 1rem;}
+    #pillows .pillows_list .pillows_txt p {font-size: 0.7rem;}
+}
+
+/* store */
+#store .inner {height: 720px; display: flex; justify-content: space-between; position: relative;}
+#store .find_store .box1 {width: 345px; height: 450px; background: #B4D7FD; position: relative;}
+#store .find_store .box1 .btn_search a .search:before {position: absolute; right: -23.1%; top: 8.8%;}
+#store .find_store h2 {position: absolute; right: -38%; bottom: 30%; padding-bottom: 10px; font-size: 4rem; transform: rotate(270deg);}
+
+#store .find_store .contents1 {position: absolute; left: 120px; top: 120px;}
+#store .find_store .contents1 .txt1 p {font-size: 1.8rem; padding-top: 10px;}
+
+#store .cinema .box2 {width: 345px; height: 345px; background: #EFF7FF; position: relative;}
+#store .cinema .box2 .btn_more a .plus:before {position: absolute; right: 36%; top: 11.5%;}
+
+#store .cinema .contents2 {position: absolute; right: 120px; top: 120px;}
+#store .cinema .contents2 .txt2 {padding-top: 10px;}
+#store .cinema .contents2 .txt2 h2 {padding-bottom: 10px; font-size: 4rem;} 
+#store .cinema .contents2 .txt2 p {font-size: 1.8rem;}
+
+@media (max-width: 768px) {
+    #store .inner {height: 900px;}
+    #store .find_store {position: absolute; left: 1.5rem;}
+    #store .find_store .box1 {width: 180px; height: 235px; position: relative;}
+    #store .find_store .box1 .btn_search a .search:before {font-size: 2.5rem; padding: 1.25rem; position: absolute; right: -27.8%;}
+    #store .find_store h2 {font-size: 2rem;}
+    #store .find_store .contents1 {position: absolute; left: 70px; top: 70px;}
+    #store .find_store .contents1 img {width: 235px;}
+    #store .find_store .contents1 .txt1 p {font-size: 1rem; padding-top: 10px;}
+
+    #store .cinema {position: absolute; top: 45rem; right: 2rem;}
+    #store .cinema .box2 {width: 200px; height: 200px; background: #EFF7FF; position: relative;}
+    #store .cinema .box2 .btn_more a .plus:before {position: absolute; right: 35%;}
+    #store .cinema .contents2 {position: absolute; right: 70px; top: 70px;}
+    #store .cinema .contents2 img {width: 230px;}
+    #store .cinema .contents2 .txt2 h2 {padding-bottom: 10px; font-size: 2rem;} 
+    #store .cinema .contents2 .txt2 p {font-size: 1rem;}
+}
+
+
+/* footer */
+#footer {background: #F9F9F9; padding: 100px 0 100px;}
+#footer .inner {display: flex; justify-content: space-between;}
+
+#footer .footer_left {width: 20%;}
+#footer .footer_left .sns {padding-top: 80px;  display: flex; justify-content: space-between;}
+#footer .footer_left .sns li i {padding-right: 8px;}
+#footer .footer_left .sns li a {display: block; color: #999; font-size: 2rem;}
+#footer .footer_left .sns i:hover {color: #71AEEF;}
+#footer .footer_left .sns a:hover {color: #71AEEF;}
+
+
+#footer .footer_center {width: 26%;}
+#footer .footer_center .company {color: #888;}
+#footer .footer_center .company span {border-left: 1px solid #888; padding-left: 10px; margin-left: 10px;}
+#footer .footer_center .call {font-size: 3rem; color: #71AEEF       ; font-weight: 600; padding-top: 5px;}
+#footer .footer_center .address {padding: 15px 0; color: #444;}
+#footer .footer_center .copy {color: #888;}
+
+
+#footer .footer_right {width: 34%; display: flex; justify-content: space-between;}
+#footer .footer_right .footer_txt2 {padding-left: 50px;}
+#footer .footer_right li {padding-bottom: 10px;}
+#footer .footer_right a {display: block; color: #888; text-align: left; font-size: 1.8rem;}
+#footer .footer_right li:first-of-type a {color: #444; font-weight: 700;}
+#footer .footer_right {border-left: 1px solid #CCCCCC; padding-left: 50px;}
+
+.gotop {background: #B4D7FD; position: fixed; right: 0; bottom: 0; width: 80px; height: 80px; cursor: pointer; z-index: 99999999;}
+.gotop i {color: #fff; font-size: 5.5rem; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);}
+
+
+
+@media (max-width: 768px) {
+    #footer {background: #F9F9F9; padding: 3rem 0 3rem;}
+    #footer .inner {margin: 0 1.5rem; display: block;}
+    .clear::after {content: ''; clear: both; display: block;}
+
+    #footer .footer_left {display: flex; flex-direction: row; justify-content: space-between; width: 100%; padding-bottom: 0.5rem; margin-bottom: 1rem; border-bottom: 1px solid #ccc; float: left; height: 5rem;}
+    #footer .footer_left .logo img {width: 7rem; margin-right: 15rem;}
+    #footer .footer_left .sns {padding: 0; width: 140px; justify-content: space-between;}
+    #footer .footer_left .sns li i {font-size: 1rem;}
+    #footer .footer_left .sns li a {font-size: 0.8rem;}
+
+    #footer .footer_center {width: 42%; float: left;}
+    #footer .footer_center .company {font-size: 0.2px;}
+    #footer .footer_center .company span {display: none;}
+    #footer .footer_center .call {font-size: 1.5rem; padding-top: 3px;}
+    #footer .footer_center .address {font-size: 0.5rem; padding: 3px 0; color: #444;}
+    #footer .footer_center .address span {display: none;}
+    #footer .footer_center .copy {font-size: 0.4rem;}
+    #footer .footer_center .copy br {display: none;}
+    
+    #footer .footer_right {width: 55%; padding-left: 1rem; float: right; padding: 1rem 0; justify-content: space-evenly;}
+    #footer .footer_right li {padding-bottom: 0.5rem;}
+    #footer .footer_right .footer_txt1 li a {font-size: 0.6rem;}
+    #footer .footer_right .footer_txt1 li:first-of-type a {font-size: 0.5rem;}
+
+    #footer .footer_right .footer_txt2 {padding-left: 0.8rem;}
+    #footer .footer_right .footer_txt2 li a {font-size: 0.6rem;}
+    #footer .footer_right .footer_txt2 li:first-of-type a {font-size: 0.5rem;}
+
+    .gotop {width: 50px; height: 50px;}
+    .gotop i {font-size: 4rem;}
+}
